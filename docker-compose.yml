@@ -1,0 +1,36 @@
+services:
+  mongo:
+    image: mongo:9
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Charge les produits d'exemple, puis s'arrête.
+  # Sera remplacé par le lancement des Spiders.
+  scraper:
+    build: ./scraper
+    command: python charger_exemples.py
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+    volumes:
+      - ./data:/data:ro
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+  app:
+    build: ./app
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo_data:

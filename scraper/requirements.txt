@@ -1,0 +1,6 @@
+scrapy==2.11.2
+# Versions fixées pour rester compatibles avec Scrapy 2.11
+twisted==25.5.0
+w3lib==2.3.1
+cryptography==46.0.3
+pymongo==4.9.1

@@ -1,0 +1,478 @@
+{
+  "produits": [
+    {
+      "_id": "4711377301589",
+      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC",
+      "marque": "MSI",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/17/LD0006211788.jpg"
+    },
+    {
+      "_id": "4711387994306",
+      "nom": "ASUS Dual GeForce RTX 5060 Ti OC Edition 16GB",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/23/61/LD0006236167.jpg"
+    },
+    {
+      "_id": "4719331355869",
+      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G",
+      "marque": "Gigabyte",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/20/LD0006212095.jpg"
+    },
+    {
+      "_id": "4719331355081",
+      "nom": "Gigabyte GeForce RTX 3050 WINDFORCE OC V2 6G",
+      "marque": "Gigabyte",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/30/26/LD0006302601.jpg"
+    },
+    {
+      "_id": "4711377301541",
+      "nom": "MSI GeForce RTX 5070 Ti 16G GAMING TRIO OC",
+      "marque": "MSI",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/23/53/LD0006235354.jpg"
+    },
+    {
+      "_id": "4712900910223",
+      "nom": "ASUS GeForce GT 1030 2 Go - GT1030-2G-BRK",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/05/13/03/LD0005130366_2.jpg"
+    },
+    {
+      "_id": "4719331312862",
+      "nom": "Gigabyte GeForce RTX 3060 WINDFORCE OC 12G (LHR)",
+      "marque": "Gigabyte",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/05/97/69/LD0005976920.jpg"
+    },
+    {
+      "_id": "4719331355715",
+      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
+      "marque": "Gigabyte",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/22/00/LD0006220040.jpg"
+    },
+    {
+      "_id": "4711377334471",
+      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "marque": "MSI",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/23/72/LD0006237272.jpg"
+    },
+    {
+      "_id": "4719331355562",
+      "nom": "Gigabyte GeForce RTX 5070 Ti GAMING OC 16G",
+      "marque": "Gigabyte",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/18/LD0006211847.jpg"
+    },
+    {
+      "_id": "4711636046213",
+      "nom": "ASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/25/10/LD0006251099.jpg"
+    },
+    {
+      "_id": "4711581491205",
+      "nom": "ASRock AMD Radeon RX 9060 XT Challenger 16GB OC",
+      "marque": "ASRock",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/24/90/LD0006249058.jpg"
+    },
+    {
+      "_id": "4710483942761",
+      "nom": "ASRock AMD Radeon RX 9070 XT Challenger 16GB",
+      "marque": "ASRock",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/29/87/LD0006298756.jpg"
+    },
+    {
+      "_id": "4711636627450",
+      "nom": "ASUS Dual GeForce RTX 5060 OC Edition Advanced 8GB",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/37/97/LD0006379755.jpg"
+    },
+    {
+      "_id": "4711387418680",
+      "nom": "Asus GeForce GT 710 2GB GDDR5 EVO",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/17/68/LD0006176832.jpg"
+    },
+    {
+      "_id": "4719331355722",
+      "nom": "Gigabyte GeForce RTX 5070 GAMING OC",
+      "marque": "Gigabyte",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.topachat.com/media/s1000/6a7dc7d543d8243c5d31a415.jpg"
+    },
+    {
+      "_id": "4711387837917",
+      "nom": "ASUS ROG Astral GeForce RTX 5080 16GB GDDR7 OC Edition",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/52/LD0006205279.jpg"
+    },
+    {
+      "_id": "4711387861516",
+      "nom": "ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/17/LD0006211713.jpg"
+    },
+    {
+      "_id": "4711387837788",
+      "nom": "ASUS PRIME GeForce RTX 5080 16GB GDDR7 OC Edition",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/20/LD0006202046.jpg"
+    },
+    {
+      "_id": "4711387856673",
+      "nom": "ASUS TUF Gaming GeForce RTX 5080 16GB GDDR7 OC Edition",
+      "marque": "ASUS",
+      "categorie": "carte graphique",
+      "caracteristiques": {},
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/52/LD0006205280.jpg"
+    }
+  ],
+  "prix": [
+    {
+      "gtin": "4711377301589",
+      "site": "LDLC",
+      "prix": 1799.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00666540.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711377301589",
+      "site": "TopAchat",
+      "prix": 1759.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027035.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711377301589",
+      "site": "Cybertek",
+      "prix": 1799.9,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-150706",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387994306",
+      "site": "LDLC",
+      "prix": 1079.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00676833.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387994306",
+      "site": "TopAchat",
+      "prix": 1049.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027838.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387994306",
+      "site": "Cybertek",
+      "prix": 979.99,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/asus-dual-geforce-rtx-5060-ti-16gb-gddr7-oc-edition-152220",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355869",
+      "site": "LDLC",
+      "prix": 1739.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00666549.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355869",
+      "site": "TopAchat",
+      "prix": 1699.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027237.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355869",
+      "site": "Cybertek",
+      "prix": 1739.9,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-151252",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355081",
+      "site": "LDLC",
+      "prix": 324.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00716763.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355081",
+      "site": "TopAchat",
+      "prix": 314.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20030695.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711377301541",
+      "site": "LDLC",
+      "prix": 1849.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00675827.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711377301541",
+      "site": "Cybertek",
+      "prix": 1849.99,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-152892",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4712900910223",
+      "site": "LDLC",
+      "prix": 149.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00261631.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4712900910223",
+      "site": "TopAchat",
+      "prix": 144.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20006758.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331312862",
+      "site": "LDLC",
+      "prix": 579.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00515907.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331312862",
+      "site": "TopAchat",
+      "prix": 569.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20014751.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355715",
+      "site": "LDLC",
+      "prix": 1119.95,
+      "en_stock": false,
+      "url": "https://www.ldlc.com/fiche/PB00671172.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355715",
+      "site": "Cybertek",
+      "prix": 999.99,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-151718",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711377334471",
+      "site": "LDLC",
+      "prix": 1049.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00676216.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711377334471",
+      "site": "Cybertek",
+      "prix": 999.99,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-152615",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355562",
+      "site": "LDLC",
+      "prix": 1779.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00666544.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355562",
+      "site": "TopAchat",
+      "prix": 1749.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027236.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711636046213",
+      "site": "LDLC",
+      "prix": 1179.95,
+      "en_stock": false,
+      "url": "https://www.ldlc.com/fiche/PB00689546.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711636046213",
+      "site": "Cybertek",
+      "prix": 1199.99,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/asus-dual-geforce-rtx-5070-12gb-gddr7-154213",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711581491205",
+      "site": "LDLC",
+      "prix": 1079.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00686694.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711581491205",
+      "site": "TopAchat",
+      "prix": 1049.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20028655.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4710483942761",
+      "site": "LDLC",
+      "prix": 1599.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00715126.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4710483942761",
+      "site": "TopAchat",
+      "prix": 1549.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20030548.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711636627450",
+      "site": "LDLC",
+      "prix": 759.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00754867.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711636627450",
+      "site": "TopAchat",
+      "prix": 749.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20032870.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387418680",
+      "site": "LDLC",
+      "prix": 89.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00649099.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387418680",
+      "site": "TopAchat",
+      "prix": 86.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20025175.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355722",
+      "site": "TopAchat",
+      "prix": 1159.99,
+      "en_stock": true,
+      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027609.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4719331355722",
+      "site": "Cybertek",
+      "prix": 1149.9,
+      "en_stock": true,
+      "url": "https://www.cybertek.fr/gigabyte-geforce-rtx-5070-gaming-oc-12g-151709",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387837917",
+      "site": "LDLC",
+      "prix": 2549.95,
+      "en_stock": false,
+      "url": "https://www.ldlc.com/fiche/PB00660810.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387861516",
+      "site": "LDLC",
+      "prix": 1749.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00666533.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387837788",
+      "site": "LDLC",
+      "prix": 2349.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00660813.html",
+      "date": "2026-12-30T23:19:28"
+    },
+    {
+      "gtin": "4711387856673",
+      "site": "LDLC",
+      "prix": 2449.95,
+      "en_stock": true,
+      "url": "https://www.ldlc.com/fiche/PB00660808.html",
+      "date": "2026-12-30T23:19:28"
+    }
+  ]
+}
