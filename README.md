@@ -4,7 +4,7 @@ Comparateur de prix et conseiller PC selon l'usage (cours, gaming, IA, esthétiq
 
 Projet final de l'unité Data Engineering, E4 DSIA, ESIEE Paris.
 
-**Auteurs :** Manon Schielin et Thomas
+**Auteurs :** Manon Schielin et Thomas Quéro
 
 ## Lancer le projet
 
