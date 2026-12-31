@@ -6,6 +6,8 @@ from datetime import datetime
 
 import pymongo
 
+from pickmypc.specs import normaliser
+
 client = pymongo.MongoClient(os.environ.get("MONGO_URI", "mongodb://localhost:27017"))
 db = client["pickmypc"]
 
@@ -20,6 +22,11 @@ for prix in exemples["prix"]:
     prix["date"] = datetime.fromisoformat(prix["date"])
     cle = {"gtin": prix["gtin"], "site": prix["site"], "date": prix["date"]}
     db["prix"].replace_one(cle, prix, upsert=True)
+
+# Recalcule les caractéristiques communes de tous les PC portables
+for produit in db["produits"].find({"categorie": "pc portable"}):
+    specs = normaliser(produit["nom"], produit["caracteristiques"])
+    db["produits"].update_one({"_id": produit["_id"]}, {"$set": {"specs": specs}})
 
 print(db["produits"].count_documents({}), "produits,", db["prix"].count_documents({}), "prix")
 

@@ -22,8 +22,17 @@ class BoutiqueSpider(scrapy.Spider):
     # Modifiable au lancement : scrapy crawl ldlc -a limite=10
     limite = 50
 
+    # Une seule catégorie si besoin : -a categorie="pc portable"
+    categorie = None
+
+    # Nombre de produits pris sur chaque page (None = tous)
+    par_page = None
+
     def start_requests(self):
         for categorie, url in self.categories.items():
+            if self.categorie and self.categorie != categorie:
+                continue
+
             yield scrapy.Request(
                 url,
                 callback=self.parse_liste,
@@ -33,7 +42,7 @@ class BoutiqueSpider(scrapy.Spider):
     def parse_liste(self, response, categorie, nb_vus):
         """Parcourt une page de résultats et ouvre chaque fiche."""
 
-        liens = response.css(self.selecteur_fiches).getall()
+        liens = response.css(self.selecteur_fiches).getall()[:self.par_page]
         reste = int(self.limite) - nb_vus
 
         for lien in liens[:reste]:

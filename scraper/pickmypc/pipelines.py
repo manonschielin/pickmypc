@@ -3,6 +3,8 @@ import re
 import pymongo
 from scrapy.exceptions import DropItem
 
+from .specs import normaliser
+
 
 class NettoyagePipeline:
 
@@ -28,6 +30,13 @@ class NettoyagePipeline:
             if not self.mots_carte_graphique.search(item["nom"]):
                 raise DropItem(f"Pas une carte graphique : {item['nom']}")
 
+        # On compare seulement des produits neufs ("Refursbished" existe vraiment)
+        if re.search(r"refur|recondition", item["nom"], re.I):
+            raise DropItem(f"Produit reconditionné : {item['nom']}")
+
+        if item["categorie"] == "pc portable":
+            item["specs"] = normaliser(item["nom"], item["caracteristiques"])
+
         # "Asus" et "ASUS" deviennent la même marque
         if item.get("marque"):
             item["marque"] = item["marque"].strip().upper()
@@ -37,7 +46,7 @@ class NettoyagePipeline:
 
 class MongoPipeline:
 
-    champs_produit = ["nom", "marque", "categorie", "caracteristiques", "image"]
+    champs_produit = ["nom", "marque", "categorie", "caracteristiques", "specs", "image"]
     champs_prix = ["gtin", "site", "prix", "en_stock", "url", "date"]
 
     def open_spider(self, spider):

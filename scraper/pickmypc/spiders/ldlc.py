@@ -12,6 +12,9 @@ class LdlcSpider(BoutiqueSpider):
         "pc portable": "https://www.ldlc.com/informatique/ordinateur-portable/pc-portable/c4265/",
     }
 
+    # LDLC range les produits par marque : on en prend 15 par page pour varier
+    par_page = 15
+
     selecteur_fiches = "li.pdt-item h3 a::attr(href)"
 
     def get_caracteristiques(self, response):

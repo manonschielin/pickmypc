@@ -22,6 +22,8 @@ Pour récupérer les produits et les prix d'un site (10 par catégorie), avec `l
 docker compose run --rm scraper scrapy crawl ldlc -a limite=10
 ```
 
+Options : `-a limite=50` (nombre de produits par catégorie) et `-a categorie="pc portable"` (une seule catégorie).
+
 Pour tout arrêter : `docker compose down`
 
 ## État du projet
@@ -29,11 +31,12 @@ Pour tout arrêter : `docker compose down`
 - [x] Structure du projet, MongoDB et première page
 - [x] Spider LDLC (cartes graphiques et PC portables)
 - [x] Spiders Topbiz, PC21 et Alternate (cartes graphiques seulement pour Alternate)
+- [x] Caractéristiques des PC portables au même format
 - [ ] Recherche avec Elasticsearch
 - [ ] Recommandation de PC portables
 - [ ] Configuration de PC fixe
 
-Au lancement, l'application contient des produits d'exemple (`data/exemples.json`) : 22 cartes graphiques et 18 PC portables, relevés les 30 et 31/12/2026.
+Au lancement, l'application contient des produits d'exemple (`data/exemples.json`) : 22 cartes graphiques et 36 PC portables, relevés les 30 et 31/12/2026.
 
 ## Architecture
 
@@ -62,7 +65,21 @@ Base MongoDB `pickmypc`.
 | `_id` | code-barres du produit (13 chiffres), commun à tous les sites |
 | `nom`, `marque`, `categorie` | texte |
 | `caracteristiques` | dictionnaire, différent selon la catégorie |
+| `specs` | PC portables seulement : caractéristiques au même format (voir ci-dessous) |
 | `image` | lien de l'image |
+
+**Champ `specs`** : calculé par `specs.py`, identique pour tous les sites. Une information absente vaut `None`.
+
+| Champ | Exemple |
+|---|---|
+| `ram_go`, `stockage_go` | 16, 512 |
+| `processeur` | Intel Core Ultra 7 |
+| `gpu`, `gpu_dediee`, `gpu_memoire_go` | NVIDIA GeForce RTX 5060, vrai, 8 |
+| `ecran_pouces`, `ecran_hz`, `resolution` | 15.6, 144, 1920 x 1080 pixels |
+| `poids_kg`, `batterie_wh` | 1.41, 70 (LDLC seulement) |
+| `systeme`, `couleur` | Windows 11 Famille, Noir |
+
+Un PC sans RAM, stockage ou processeur connu ne pourra pas être recommandé.
 
 **Collection `prix`** : un document par produit, par site et par relevé
 
