@@ -16,17 +16,24 @@ docker compose up --build
 
 L'application est disponible sur http://localhost:8501.
 
+Pour récupérer les produits et les prix de LDLC (10 par catégorie) :
+
+```
+docker compose run --rm scraper scrapy crawl ldlc -a limite=10
+```
+
 Pour tout arrêter : `docker compose down`
 
 ## État du projet
 
 - [x] Structure du projet, MongoDB et première page
-- [ ] Spiders LDLC, TopAchat et Cybertek
+- [x] Spider LDLC (cartes graphiques et PC portables)
+- [ ] Spider Cybertek
 - [ ] Recherche avec Elasticsearch
 - [ ] Recommandation de PC portables
 - [ ] Configuration de PC fixe
 
-Pour l'instant, l'application affiche des produits d'exemple (`data/exemples.json`) : 20 cartes graphiques relevées le 30/12/2026.
+Au lancement, l'application contient des produits d'exemple (`data/exemples.json`) : 20 cartes graphiques relevées le 30/12/2026.
 
 ## Architecture
 
@@ -55,11 +62,19 @@ Base MongoDB `pickmypc`.
 | Champ | Contenu |
 |---|---|
 | `gtin` | code-barres, correspond au `_id` du produit |
-| `site` | `LDLC`, `TopAchat` ou `Cybertek` |
+| `site` | `LDLC` ou `Cybertek` |
 | `prix` | nombre, en euros |
 | `en_stock` | vrai ou faux |
 | `url` | page du produit |
 | `date` | date du relevé |
+
+## Sources des données
+
+Nous respectons le `robots.txt` de chaque site, avec 1,5 seconde entre deux requêtes et un nombre limité de produits.
+
+Nous avons lu les conditions des sites avant de les utiliser. TopAchat interdit l'extraction de ses données : nous l'avons donc écarté.
+
+Ce projet est scolaire et non commercial.
 
 ## Organisation
 

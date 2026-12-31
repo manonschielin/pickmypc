@@ -126,7 +126,7 @@
       "marque": "Gigabyte",
       "categorie": "carte graphique",
       "caracteristiques": {},
-      "image": "https://media.topachat.com/media/s1000/6a7dc7d543d8243c5d31a415.jpg"
+      "image": null
     },
     {
       "_id": "4711387837917",
@@ -172,14 +172,6 @@
     },
     {
       "gtin": "4711377301589",
-      "site": "TopAchat",
-      "prix": 1759.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027035.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4711377301589",
       "site": "Cybertek",
       "prix": 1799.9,
       "en_stock": true,
@@ -192,14 +184,6 @@
       "prix": 1079.95,
       "en_stock": true,
       "url": "https://www.ldlc.com/fiche/PB00676833.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4711387994306",
-      "site": "TopAchat",
-      "prix": 1049.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027838.html",
       "date": "2026-12-30T23:19:28"
     },
     {
@@ -220,14 +204,6 @@
     },
     {
       "gtin": "4719331355869",
-      "site": "TopAchat",
-      "prix": 1699.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027237.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4719331355869",
       "site": "Cybertek",
       "prix": 1739.9,
       "en_stock": true,
@@ -240,14 +216,6 @@
       "prix": 324.95,
       "en_stock": true,
       "url": "https://www.ldlc.com/fiche/PB00716763.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4719331355081",
-      "site": "TopAchat",
-      "prix": 314.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20030695.html",
       "date": "2026-12-30T23:19:28"
     },
     {
@@ -275,27 +243,11 @@
       "date": "2026-12-30T23:19:28"
     },
     {
-      "gtin": "4712900910223",
-      "site": "TopAchat",
-      "prix": 144.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20006758.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
       "gtin": "4719331312862",
       "site": "LDLC",
       "prix": 579.95,
       "en_stock": true,
       "url": "https://www.ldlc.com/fiche/PB00515907.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4719331312862",
-      "site": "TopAchat",
-      "prix": 569.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20014751.html",
       "date": "2026-12-30T23:19:28"
     },
     {
@@ -339,14 +291,6 @@
       "date": "2026-12-30T23:19:28"
     },
     {
-      "gtin": "4719331355562",
-      "site": "TopAchat",
-      "prix": 1749.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027236.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
       "gtin": "4711636046213",
       "site": "LDLC",
       "prix": 1179.95,
@@ -371,27 +315,11 @@
       "date": "2026-12-30T23:19:28"
     },
     {
-      "gtin": "4711581491205",
-      "site": "TopAchat",
-      "prix": 1049.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20028655.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
       "gtin": "4710483942761",
       "site": "LDLC",
       "prix": 1599.95,
       "en_stock": true,
       "url": "https://www.ldlc.com/fiche/PB00715126.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4710483942761",
-      "site": "TopAchat",
-      "prix": 1549.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20030548.html",
       "date": "2026-12-30T23:19:28"
     },
     {
@@ -403,35 +331,11 @@
       "date": "2026-12-30T23:19:28"
     },
     {
-      "gtin": "4711636627450",
-      "site": "TopAchat",
-      "prix": 749.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20032870.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
       "gtin": "4711387418680",
       "site": "LDLC",
       "prix": 89.95,
       "en_stock": true,
       "url": "https://www.ldlc.com/fiche/PB00649099.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4711387418680",
-      "site": "TopAchat",
-      "prix": 86.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20025175.html",
-      "date": "2026-12-30T23:19:28"
-    },
-    {
-      "gtin": "4719331355722",
-      "site": "TopAchat",
-      "prix": 1159.99,
-      "en_stock": true,
-      "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20027609.html",
       "date": "2026-12-30T23:19:28"
     },
     {

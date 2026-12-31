@@ -1,3 +1,5 @@
+import os
+
 BOT_NAME = "pickmypc"
 
 SPIDER_MODULES = ["pickmypc.spiders"]
@@ -9,6 +11,13 @@ DOWNLOAD_DELAY = 1.5
 CONCURRENT_REQUESTS_PER_DOMAIN = 1
 
 TELNETCONSOLE_ENABLED = False
+
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
+
+ITEM_PIPELINES = {
+    "pickmypc.pipelines.NettoyagePipeline": 300,
+    "pickmypc.pipelines.MongoPipeline": 400,
+}
 
 REQUEST_FINGERPRINTER_IMPLEMENTATION = "2.7"
 TWISTED_REACTOR = "twisted.internet.asyncioreactor.AsyncioSelectorReactor"
