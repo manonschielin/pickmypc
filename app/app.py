@@ -18,7 +18,14 @@ db = get_db()
 st.title("PickMyPC")
 st.write("Trouve le PC qu'il te faut et les composants les moins chers.")
 
-produits = {p["nom"]: p for p in db["produits"].find().sort("nom", 1)}
+# On garde seulement les produits qui ont au moins un prix
+codes_avec_prix = db["prix"].distinct("gtin")
+
+produits = {}
+for p in db["produits"].find({"_id": {"$in": codes_avec_prix}}).sort("nom", 1):
+    # Deux produits peuvent avoir le même nom : on ajoute alors le code-barres
+    nom = p["nom"] if p["nom"] not in produits else f"{p['nom']} ({p['_id']})"
+    produits[nom] = p
 
 if not produits:
     st.info("Aucun produit pour le moment. Recharge la page dans quelques secondes.")

@@ -16,7 +16,7 @@ docker compose up --build
 
 L'application est disponible sur http://localhost:8501.
 
-Pour récupérer les produits et les prix de LDLC (10 par catégorie) :
+Pour récupérer les produits et les prix d'un site (10 par catégorie), avec `ldlc`, `topbiz`, `pc21` ou `alternate` :
 
 ```
 docker compose run --rm scraper scrapy crawl ldlc -a limite=10
@@ -28,12 +28,12 @@ Pour tout arrêter : `docker compose down`
 
 - [x] Structure du projet, MongoDB et première page
 - [x] Spider LDLC (cartes graphiques et PC portables)
-- [ ] Spider Cybertek
+- [x] Spiders Topbiz, PC21 et Alternate (cartes graphiques seulement pour Alternate)
 - [ ] Recherche avec Elasticsearch
 - [ ] Recommandation de PC portables
 - [ ] Configuration de PC fixe
 
-Au lancement, l'application contient des produits d'exemple (`data/exemples.json`) : 20 cartes graphiques relevées le 30/12/2026.
+Au lancement, l'application contient des produits d'exemple (`data/exemples.json`) : 22 cartes graphiques et 18 PC portables, relevés les 30 et 31/12/2026.
 
 ## Architecture
 
@@ -43,6 +43,13 @@ Au lancement, l'application contient des produits d'exemple (`data/exemples.json
 | `mongo` | stocke les données |
 | `app/` | application web Streamlit |
 | `data/` | produits d'exemple |
+
+## Les Spiders
+
+`boutique.py` contient le code commun : parcourir les listes, ouvrir les fiches et lire les données.
+Chaque Spider hérite de cette classe et précise seulement ce qui change sur son site.
+
+Pour ajouter un site, il suffit de créer une nouvelle Spider avec son nom, ses adresses et ses sélecteurs.
 
 ## Format des données
 
@@ -62,7 +69,7 @@ Base MongoDB `pickmypc`.
 | Champ | Contenu |
 |---|---|
 | `gtin` | code-barres, correspond au `_id` du produit |
-| `site` | `LDLC` ou `Cybertek` |
+| `site` | `LDLC`, `Topbiz`, `PC21` ou `Alternate` |
 | `prix` | nombre, en euros |
 | `en_stock` | vrai ou faux |
 | `url` | page du produit |
@@ -70,9 +77,12 @@ Base MongoDB `pickmypc`.
 
 ## Sources des données
 
-Nous respectons le `robots.txt` de chaque site, avec 1,5 seconde entre deux requêtes et un nombre limité de produits.
+Nous respectons le `robots.txt` de chaque site, avec 2 secondes entre deux requêtes et un nombre limité de produits.
 
-Nous avons lu les conditions des sites avant de les utiliser. TopAchat interdit l'extraction de ses données : nous l'avons donc écarté.
+Nous avons lu les conditions des sites avant de les utiliser. Sites écartés :
+
+- **TopAchat** interdit l'extraction de ses données.
+- **Cybertek, Grosbill et 1foDiscount** bloquent les robots (erreur 403). Nous n'avons pas cherché à contourner ce blocage.
 
 Ce projet est scolaire et non commercial.
 
