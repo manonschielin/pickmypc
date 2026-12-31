@@ -12,9 +12,9 @@ db = client["pickmypc"]
 with open("/data/exemples.json", encoding="utf-8") as fichier:
     exemples = json.load(fichier)
 
-# replace_one + upsert : pas de doublon si on relance
+# $setOnInsert : ajoute les produits absents, sans écraser les vraies fiches
 for produit in exemples["produits"]:
-    db["produits"].replace_one({"_id": produit["_id"]}, produit, upsert=True)
+    db["produits"].update_one({"_id": produit["_id"]}, {"$setOnInsert": produit}, upsert=True)
 
 for prix in exemples["prix"]:
     prix["date"] = datetime.fromisoformat(prix["date"])
