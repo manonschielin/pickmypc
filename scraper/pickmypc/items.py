@@ -10,6 +10,7 @@ class ProduitItem(scrapy.Item):
     marque = scrapy.Field()
     categorie = scrapy.Field()
     caracteristiques = scrapy.Field()
+    specs = scrapy.Field()
     image = scrapy.Field()
 
     # Prix relevé sur le site
