@@ -1,8 +1,13 @@
+import re
+
 import pymongo
 from scrapy.exceptions import DropItem
 
 
 class NettoyagePipeline:
+
+    # Mots présents dans le nom de toutes les cartes graphiques
+    mots_carte_graphique = re.compile(r"geforce|radeon|quadro|\b(rtx|gtx|gt|rx|arc)\b", re.I)
 
     def process_item(self, item, spider):
 
@@ -17,6 +22,15 @@ class NettoyagePipeline:
         item["gtin"] = str(item["gtin"]).strip().zfill(13)
         item["prix"] = float(item["prix"])
         item["nom"] = " ".join(item["nom"].split())
+
+        # Certains sites mélangent d'autres composants dans la catégorie
+        if item["categorie"] == "carte graphique":
+            if not self.mots_carte_graphique.search(item["nom"]):
+                raise DropItem(f"Pas une carte graphique : {item['nom']}")
+
+        # "Asus" et "ASUS" deviennent la même marque
+        if item.get("marque"):
+            item["marque"] = item["marque"].strip().upper()
 
         return item
 
@@ -38,14 +52,17 @@ class MongoPipeline:
         produit = {champ: item.get(champ) for champ in self.champs_produit}
 
         # LDLC a les fiches les plus complètes : il sert de référence.
-        # Les autres sites ajoutent seulement les produits absents.
-        operation = "$set" if item["site"] == "LDLC" else "$setOnInsert"
+        # Les autres sites ajoutent les produits absents ou complètent
+        # une fiche qui n'a pas encore de caractéristiques.
+        ancien = self.db["produits"].find_one({"_id": item["gtin"]})
+        a_completer = ancien and not ancien["caracteristiques"] and produit["caracteristiques"]
 
-        self.db["produits"].update_one(
-            {"_id": item["gtin"]},
-            {operation: produit},
-            upsert=True,
-        )
+        if item["site"] == "LDLC" or not ancien or a_completer:
+            self.db["produits"].update_one(
+                {"_id": item["gtin"]},
+                {"$set": produit},
+                upsert=True,
+            )
 
         # Un document par relevé, pour garder l'historique des prix
         self.db["prix"].insert_one({champ: item.get(champ) for champ in self.champs_prix})
