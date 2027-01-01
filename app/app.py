@@ -1,17 +1,9 @@
-import os
-
 import pandas as pd
-import pymongo
 import streamlit as st
 
+from base import get_db
+
 st.set_page_config(page_title="PickMyPC", page_icon="💻")
-
-
-@st.cache_resource
-def get_db():
-    client = pymongo.MongoClient(os.environ.get("MONGO_URI", "mongodb://localhost:27017"))
-    return client["pickmypc"]
-
 
 db = get_db()
 
