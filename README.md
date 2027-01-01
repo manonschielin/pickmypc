@@ -32,8 +32,9 @@ Pour tout arrêter : `docker compose down`
 - [x] Spider LDLC (cartes graphiques et PC portables)
 - [x] Spiders Topbiz, PC21 et Alternate (cartes graphiques seulement pour Alternate)
 - [x] Caractéristiques des PC portables au même format
+- [x] Note des PC portables par usage, avec une page de test
 - [ ] Recherche avec Elasticsearch
-- [ ] Recommandation de PC portables
+- [ ] Page de recommandation complète
 - [ ] Configuration de PC fixe
 
 Au lancement, l'application contient des produits d'exemple (`data/exemples.json`) : 22 cartes graphiques et 36 PC portables, relevés les 30 et 31/12/2026.
@@ -91,6 +92,25 @@ Un PC sans RAM, stockage ou processeur connu ne pourra pas être recommandé.
 | `en_stock` | vrai ou faux |
 | `url` | page du produit |
 | `date` | date du relevé |
+
+## Recommandation des PC portables
+
+`app/recommandation.py` fonctionne en trois étapes :
+
+1. Retirer les PC trop chers, en rupture de stock ou qui ne respectent pas les critères.
+2. Donner à chaque critère une note entre 0 et 1.
+3. Additionner ces notes selon l'importance du critère pour l'usage, pour obtenir une note sur 100.
+
+| Usage | Importance des critères |
+|---|---|
+| Cours | poids 25, batterie 20, processeur 20, RAM 15, prix 15, stockage 5 |
+| Gaming | carte graphique 50, processeur 20, fluidité de l'écran 15, RAM 15 |
+| IA | mémoire graphique 45, RAM 25, processeur 15, stockage 15 |
+| Esthétique | couleur 35, poids 25, résolution 25, processeur 15 |
+
+Une information absente reçoit la note neutre de 0,5, ou 0,3 pour le poids et la batterie, par prudence. En gaming, seuls les PC avec une carte graphique dédiée sont proposés.
+
+Limites : ces notes viennent de nos propres règles, pas de tests de performance. Le processeur est noté selon sa gamme, sans tenir compte de sa génération.
 
 ## Sources des données
 
